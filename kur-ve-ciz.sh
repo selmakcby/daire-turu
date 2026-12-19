@@ -28,7 +28,9 @@ command -v ffmpeg >/dev/null 2>&1 || dur "ffmpeg bulunamadi." \
     "Linux:  sudo apt-get install ffmpeg" \
     "macOS:  brew install ffmpeg"
 command -v ffprobe >/dev/null 2>&1 || dur "ffprobe bulunamadi (ffmpeg paketiyle gelir)."
-if ! ffmpeg -hide_banner -encoders 2>/dev/null | grep -q libx264; then
+# Not: cikti once degiskene alinir; "ffmpeg | grep -q" pipefail altinda SIGPIPE ile yanlis hata verir.
+KODLAYICILAR="$(ffmpeg -hide_banner -encoders 2>/dev/null || true)"
+if ! grep -q libx264 <<<"$KODLAYICILAR"; then
     dur "ffmpeg H.264 (libx264) kodlayicisi olmadan derlenmis." \
         "libx264 iceren bir ffmpeg kur (Linux: apt-get install ffmpeg, macOS: brew install ffmpeg)."
 fi
