@@ -8,7 +8,7 @@ Prompt yok. higgsfield.ai/mcp → Claude sekmesi → "Add Higgsfield to Claude" 
 ## Adım 2 — Maketi çizdir
 
 ```
-Use Higgsfield. In the Higgsfield sandbox, clone https://github.com/selmakcby/daire-turu and run ./kur-ve-ciz.sh. It builds a small C++ renderer and draws the apartment described in plan.json as a white 3D model video: an orbit above the apartment with the roof removed, then an eye-level walk through it.
+Use Higgsfield. In the Higgsfield sandbox, clone https://github.com/selmakcby/daire-turu (if the folder already exists, delete it and clone again) and run ./kur-ve-ciz.sh. It takes about two minutes, so run it in the background and check on it. It builds a small C++ renderer and draws the apartment described in plan.json as a white 3D model video: an orbit above the apartment with the roof removed, then an eye-level walk through it.
 
 When it finishes, show me the contact sheet (cikti/foy.jpg) and tell me the length, the frame count and the walk report the program prints. Do not generate anything paid yet.
 ```
@@ -22,7 +22,7 @@ Here is my floor plan: [kat planı görseli ya da oda oda ölçüler, metre]. Re
 ## Adım 3 — Seedance 2.6 ile taslak (ucuz)
 
 ```
-Upload the white model video to Higgsfield and use Seedance 2.6 Flash, video edit mode, 720p, to turn it into a photoreal furnished apartment, like a premium real estate listing film. Show me the price first.
+Upload the white model video to Higgsfield and use Seedance 2.6 Flash (the cheaper model, not Seedance 2.6), video edit mode with the model video as the video reference, 720p, with sound, to turn it into a photoreal furnished apartment, like a premium real estate listing film. Show me the price first.
 
 Keep the camera move, the timing, the cut, and every wall, door opening, window and piece of furniture exactly where it is. Do not add or remove walls.
 
