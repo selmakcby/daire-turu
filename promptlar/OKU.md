@@ -46,7 +46,7 @@ Two things are wrong. The entrance hall is too dark: make it bright, with white 
 Maketin kendisinde bir şey değişecekse (ör. koltuğun yeri): prompt'la değil `plan.json`'da.
 
 ```
-In plan.json, move the sofa 30 cm toward the window, run ./kur-ve-ciz.sh again and show me the new contact sheet.
+In plan.json, move the sofa 30 cm away from the TV, toward the entrance, run ./kur-ve-ciz.sh again and show me the new contact sheet.
 ```
 
 ## Adım 5 — Final
