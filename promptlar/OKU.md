@@ -28,9 +28,9 @@ Keep the camera move, the timing, the cut, and every wall, door opening, window 
 
 SHOT 1 (0-8 s, orbit above the apartment with the roof removed): a photoreal cutaway of a furnished apartment seen from above, like a detailed architectural scale model photographed in a bright studio. [Warm oak floors, white plaster walls, a beige linen sofa, an oak dining table with four chairs, a white kitchen with a stone-top island, beds with soft linen bedding, a tiled bathroom, a balcony with a wooden deck and a slim metal railing.] Soft even daylight, clean light neutral background.
 
-SHOT 2 (8-20 s, eye-level walk from the entrance hall through the living room, past the kitchen island, toward the balcony): the same apartment as a real, bright, lived-in interior. [Warm oak floor, white walls and ceiling, the beige linen sofa with cushions and a throw, a wool rug, a low oak TV unit with a television, the oak dining table and chairs, the white kitchen with a stone countertop island and two pendant lights, a tall steel fridge, glass windows with thin frames and a city view in soft morning light, sheer curtains, green plants, framed abstract art.]
+SHOT 2 (8-20 s, eye-level walk from the entrance hall through the living room, past the kitchen island, toward the balcony): the same apartment as a real, bright, lived-in interior. [Warm oak floor, white walls and ceiling, the beige linen sofa with cushions and a throw, a wool rug, a low oak TV unit with a switched-off television, the oak dining table and chairs, the white kitchen with a stone countertop island and two pendant lights, a tall steel fridge, glass windows with thin frames and a generic city view in soft morning light, sheer curtains, green plants, plain walls.]
 
-Remove every flat grey colour. No people. No text, no signs, no logos. Sound: soft quiet room ambience only, no music, no voices.
+Remove every flat grey colour. No people. No artwork, no text, no signs, no logos, no brands. Sound: soft quiet room ambience only, no music, no voices.
 
 When it is done, put my white model and the result side by side and show me one frame for every second.
 ```
@@ -52,7 +52,15 @@ In plan.json, move the sofa 30 cm toward the window, run ./kur-ve-ciz.sh again a
 ## Adım 5 — Final
 
 ```
-I approve this draft. Now make the final with Seedance 2.6 (not Flash), video edit mode, 1080p, with the same model video and the same prompt. Show me the price first. Then show me the final next to the white model.
+I approve this draft. Now make the final with Seedance 2.6 (not Flash), video edit mode, 720p, with the same model video and the same prompt. Show me the price first. Then show me the final next to the white model.
+```
+
+Not: 1080p istersen prompt'ta 720p yerine 1080p yaz ve fiyatı yeniden sor; daha pahalıdır. Final içerik filtresine takılırsa (bende ilk denemede oldu, kredi kesilmedi) prompt'tan duvar tablolarını ve açık televizyon görüntüsünü çıkar.
+
+## İsteğe bağlı — kendi manzaran
+
+```
+Here is a photo of the real view from this apartment: [balkondan çekilmiş fotoğraf]. Upload it to Higgsfield and make the draft again with this photo as an image reference. Through the windows and from the balcony in SHOT 2 show the view from this photo. Keep everything else the same.
 ```
 
 ## İsteğe bağlı — aynı daire, başka döşeme
