@@ -1,0 +1,68 @@
+{
+  "ad": "Ornek 2+1 daire (yaklasik 84 m2)",
+  "video": { "genislik": 1280, "yukseklik": 720, "fps": 24 },
+  "duvar": { "yukseklik": 2.7, "kalinlik": 0.15 },
+
+  "odalar": [
+    { "ad": "salon_ve_mutfak", "x": 0.0, "z": 0.0, "en": 6.6, "derinlik": 5.4 },
+    { "ad": "yatak_odasi_1",   "x": 6.6, "z": 0.0, "en": 3.8, "derinlik": 5.4 },
+    { "ad": "yatak_odasi_2",   "x": 0.0, "z": 5.4, "en": 3.8, "derinlik": 3.2 },
+    { "ad": "giris_holu",      "x": 3.8, "z": 5.4, "en": 2.6, "derinlik": 3.2 },
+    { "ad": "banyo",           "x": 6.4, "z": 5.4, "en": 2.4, "derinlik": 3.2 }
+  ],
+
+  "balkon": { "x": 2.8, "z": -1.5, "en": 3.6, "derinlik": 1.5, "korkuluk": 1.0 },
+
+  "acikliklar": [
+    { "tip": "kapi", "x": 5.1,  "z": 8.6, "en": 1.0, "yukseklik": 2.1 },
+    { "tip": "kapi", "x": 5.1,  "z": 5.4, "en": 1.2, "yukseklik": 2.1 },
+    { "tip": "kapi", "x": 3.8,  "z": 6.6, "en": 0.9, "yukseklik": 2.1 },
+    { "tip": "kapi", "x": 6.4,  "z": 6.6, "en": 0.8, "yukseklik": 2.1 },
+    { "tip": "kapi", "x": 6.6,  "z": 4.5, "en": 0.9, "yukseklik": 2.1 },
+    { "tip": "kapi", "x": 4.2,  "z": 0.0, "en": 1.6, "yukseklik": 2.2 },
+
+    { "tip": "pencere", "x": 1.7,  "z": 0.0, "en": 1.6, "alt": 0.9, "ust": 2.2 },
+    { "tip": "pencere", "x": 0.0,  "z": 3.8, "en": 1.2, "alt": 1.1, "ust": 2.1 },
+    { "tip": "pencere", "x": 8.5,  "z": 0.0, "en": 1.6, "alt": 0.9, "ust": 2.2 },
+    { "tip": "pencere", "x": 10.4, "z": 4.4, "en": 1.4, "alt": 0.9, "ust": 2.2 },
+    { "tip": "pencere", "x": 1.0,  "z": 8.6, "en": 1.2, "alt": 0.9, "ust": 2.2 },
+    { "tip": "pencere", "x": 7.6,  "z": 8.6, "en": 0.6, "alt": 1.5, "ust": 2.1 }
+  ],
+
+  "esyalar": [
+    { "tip": "tezgah",       "x": 0.31, "z": 3.80, "en": 2.8, "derinlik": 0.62, "donus": 90 },
+    { "tip": "tezgah",       "x": 1.72, "z": 5.02, "en": 2.2, "derinlik": 0.62, "donus": 180 },
+    { "tip": "buzdolabi",    "x": 0.35, "z": 2.05, "en": 0.7, "derinlik": 0.7,  "donus": 90 },
+    { "tip": "ada",          "x": 2.40, "z": 3.45, "en": 1.8, "derinlik": 0.9 },
+    { "tip": "yemek_masasi", "x": 2.30, "z": 1.60, "en": 1.4, "derinlik": 0.8 },
+    { "tip": "sandalye",     "x": 1.95, "z": 0.80, "en": 0.45, "derinlik": 0.45, "donus": 0 },
+    { "tip": "sandalye",     "x": 2.65, "z": 0.80, "en": 0.45, "derinlik": 0.45, "donus": 0 },
+    { "tip": "sandalye",     "x": 1.95, "z": 2.40, "en": 0.45, "derinlik": 0.45, "donus": 180 },
+    { "tip": "sandalye",     "x": 2.65, "z": 2.40, "en": 0.45, "derinlik": 0.45, "donus": 180 },
+    { "tip": "tv_unitesi",   "x": 5.80, "z": 0.30, "en": 1.4, "derinlik": 0.45 },
+    { "tip": "koltuk",       "x": 5.60, "z": 3.05, "en": 2.0, "derinlik": 0.9,  "donus": 180 },
+    { "tip": "sehpa",        "x": 5.60, "z": 1.65, "en": 1.0, "derinlik": 0.55 },
+
+    { "tip": "yatak",          "x": 9.32, "z": 2.70, "en": 1.6, "derinlik": 2.0, "donus": 270 },
+    { "tip": "gardirop",       "x": 8.90, "z": 5.02, "en": 1.8, "derinlik": 0.6, "donus": 180 },
+    { "tip": "calisma_masasi", "x": 7.90, "z": 0.38, "en": 1.2, "derinlik": 0.6 },
+    { "tip": "sandalye",       "x": 7.90, "z": 1.00, "en": 0.45, "derinlik": 0.45, "donus": 180 },
+
+    { "tip": "yatak",    "x": 1.08, "z": 6.60, "en": 1.4, "derinlik": 2.0, "donus": 90 },
+    { "tip": "gardirop", "x": 2.80, "z": 8.22, "en": 1.6, "derinlik": 0.6, "donus": 180 },
+
+    { "tip": "lavabo", "x": 7.60, "z": 5.70, "en": 0.6,  "derinlik": 0.45 },
+    { "tip": "dus",    "x": 8.31, "z": 8.11, "en": 0.85, "derinlik": 0.85, "donus": 180 },
+
+    { "tip": "kutu", "x": 6.15, "z": 7.60, "en": 0.4, "derinlik": 1.0, "yukseklik": 1.0 }
+  ],
+
+  "planlar": [
+    { "no": 1, "bas": 0, "son": 191, "lens": 28, "tip": "yorunge", "tavan": false,
+      "merkez": [5.2, 0.6, 3.55], "yaricap": 18.5, "yukseklik_acisi": 45,
+      "baslangic_acisi": -60, "donus_acisi": 105 },
+    { "no": 2, "bas": 192, "son": 479, "lens": 24, "tip": "yuruyus", "tavan": true,
+      "goz_yuksekligi": 1.5, "ileri_bakis": 1.2, "bakis_egimi": 0.15,
+      "yol": [[5.1, 7.9], [5.1, 6.2], [5.05, 5.0], [4.25, 4.35], [3.95, 3.0], [4.1, 2.4], [4.2, 1.95], [4.2, 1.75]] }
+  ]
+}
